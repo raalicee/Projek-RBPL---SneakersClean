@@ -1,0 +1,78 @@
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #FFF5F5; display: flex; min-height: 100vh; }
+
+        .sidebar {
+            width: 260px; background: #fff; border-right: 1px solid #eee;
+            display: flex; flex-direction: column; padding: 20px; position: fixed; height: 100%;
+        }
+        .sidebar-logo h2 { font-size: 22px; margin-bottom: 40px; color: #333; }
+        .sidebar-logo span { color: #A4B2DE; }
+        .nav-links { list-style: none; flex-grow: 1; }
+        .nav-links li { margin-bottom: 15px; }
+        .nav-links a {
+            text-decoration: none; color: #666; display: flex; align-items: center;
+            padding: 12px 15px; border-radius: 10px; transition: 0.3s;
+        }
+        .nav-links li.active a { background: #A4B2DE; color: white; }
+        .nav-links i { margin-right: 10px; }
+
+        .main-content { 
+            margin-left: 260px; 
+            width: calc(100% - 260px); 
+            padding: 40px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+        }
+
+        .container { width: 100%; max-width: 500px; }
+        .page-title { font-size: 24px; font-weight: 600; margin-bottom: 25px; }
+
+        .header-box { 
+            background: #A4B2DE; padding: 25px; border-radius: 20px; 
+            margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .header-box h2 { font-size: 28px; margin-bottom: 10px; }
+        .header-box p { font-size: 14px; margin-bottom: 5px; color: #333; }
+        
+        .status-badge-inline {
+            display: inline-block; padding: 4px 12px; border-radius: 8px;
+            font-size: 11px; font-weight: 600; background: rgba(255,255,255,0.5); margin-top: 5px;
+        }
+
+        /* Timeline Section */
+        .section-title { font-size: 20px; font-weight: 600; margin-bottom: 20px; }
+        .timeline { margin-left: 20px; border-left: 2px solid #E0E0E0; padding: 10px 0; margin-bottom: 30px; }
+        .t-item { position: relative; padding-bottom: 30px; padding-left: 30px; }
+        
+        .t-item::before {
+            content: ''; position: absolute; left: -9px; top: 5px;
+            width: 16px; height: 16px; border-radius: 50%; background: #ccc;
+        }
+        .t-item.active::before { background: #4CAF50; border: 3px solid #C8E6C9; }
+        
+        .t-item h4 { font-size: 16px; font-weight: 600; }
+        .t-item p { font-size: 12px; color: #777; }
+
+        .btn-warranty {
+            width: 100%; background: #E53935; color: white; padding: 18px;
+            border: none; border-radius: 20px; font-weight: 600; font-size: 18px;
+            cursor: pointer; box-shadow: 0 4px 0px #b71c1c; transition: 0.2s;
+        }
+        .btn-warranty:hover { opacity: 0.9; }
+        .btn-warranty:active { transform: translateY(3px); box-shadow: none; }
+        .warranty-note { font-size: 11px; color: #999; margin-top: 12px; text-align: center; }
+
+        .back-link { text-decoration: none; color: #666; font-size: 14px; margin-bottom: 20px; display: inline-block; }
+
+        .notif-garansi {
+        padding: 20px;
+        border: 2px solid #000;
+        border-radius: 20px;
+        box-shadow: 5px 5px 0px #000;
+        text-align: left;
+        }
+        .notif-garansi.kuning { background-color: #FFE0B2; }
+        .notif-garansi.hijau { background-color: #C8E6C9; }
+        .notif-garansi h4 { font-weight: 700; margin-bottom: 5px; font-size: 16px; }
+        .notif-garansi p { font-size: 13px; line-height: 1.4; }
